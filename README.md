@@ -1,8 +1,13 @@
 <h1 align="center">Ina Adhikari</h1>
-<h3 align="center">UI/UX Designer · Full-Stack Developer · Computing Graduate</h3>
 
 <p align="center">
-  Designs in Figma, builds in code. From wireframe to working app.
+  <a href="https://ina.com.np/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF5722&center=true&vCenter=true&width=520&height=40&lines=UI%2FUX+Designer;Full-Stack+Developer;Hackathon+Winner" alt="UI/UX Designer, Full-Stack Developer, Hackathon Winner"/>
+  </a>
+</p>
+
+<p align="center">
+  Computing graduate · Designs in Figma, builds in code · From wireframe to working app
 </p>
 
 <p align="center">
@@ -18,10 +23,15 @@
   <a href="https://linkedin.com/in/ina-adhikari-555618311">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  <!-- RESUME BADGE: paste your CV PDF link in place of YOUR_CV_PDF_LINK, then delete the two comment marks at the ends of this block
+  <a href="YOUR_CV_PDF_LINK">
+    <img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
+  </a>
+  -->
 </p>
 
 <p align="center">
-  <b>Open to full-time roles and freelance projects</b> · UI/UX design · Frontend · Full-stack · Based in Bhaktapur, Nepal
+  <b>Open to full-time roles and freelance projects</b> · UI/UX design · Frontend · Full-stack · Bhaktapur, Nepal
 </p>
 
 ---
@@ -31,10 +41,14 @@
 - BSc (Hons) Computing graduate, **First Class Honours**, Islington College × London Metropolitan University
 - **Islington Hackathon 2026 winner**
 - Former UI/UX Designer at **Sriyog Consulting**, where I built interfaces for real web and mobile products
-- Designed **GardenSewa** end to end, from research and wireframes to the final UI
+- Designed [**GardenSewa**](https://www.gardensewa.com/) end to end
 - Hold **4 AWS certifications** across cloud, data engineering and machine learning
 - I bridge design and development, from Figma wireframes to working React and Flutter apps
-- Currently deepening my Next.js and full-stack skills
+
+### Currently
+
+- Learning **Node.js**, **Python** and **database administration (DBA)**
+- Building an **AI-powered Resume and Cover Letter** tool
 
 ---
 
@@ -44,17 +58,15 @@ My portfolio is a game. Steer through the road, dodge the traffic, and collect 7
 
 <p align="center">
   <a href="https://ina.com.np/">
-    <img src="https://img.shields.io/badge/%E2%96%B6%20START%20ENGINE-ffc400?style=for-the-badge&logoColor=black&labelColor=111111"/>
+    <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/ina-road.gif" width="250" alt="Ina's Road gameplay: a red car dodging traffic and collecting stars"/>
   </a>
 </p>
 
-<!-- Optional: record a short GIF of the game, save it as assets/ina-road.gif in this repo, then remove these comment marks:
 <p align="center">
   <a href="https://ina.com.np/">
-    <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/ina-road.gif" width="320" alt="Ina's Road gameplay"/>
+    <img src="https://img.shields.io/badge/%E2%96%B6%20START%20ENGINE-ffc400?style=for-the-badge&logoColor=black&labelColor=111111"/>
   </a>
 </p>
--->
 
 Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio.html).
 
@@ -78,6 +90,7 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
 **Backend & Database**
 
 <p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/nodejs/nodejs-original.svg" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/java/java-original.svg" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/python/python-original.svg" width="40" height="40" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/mysql/mysql-original.svg" width="40" height="40" />&nbsp;&nbsp;
@@ -110,7 +123,9 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
   <tr>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>Ina's Road (this portfolio)</h3>
-      <p>A playable portfolio: a canvas racing game with sound, haptics, touch controls and a 60/120Hz-safe game loop that unlocks my work</p>
+      <p>A playable portfolio: a racing game you finish to unlock my work.</p>
+      <p><b>Result:</b> runs at the same speed on 60Hz and 120Hz screens, with touch controls on phones.</p>
+      <p><b>Built &amp; learned:</b> a fixed-timestep game loop, sound generated in code with Web Audio, and mobile swipe input.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
         <img src="https://img.shields.io/badge/Canvas-E34F26?style=flat-square&logo=html5&logoColor=white"/>
@@ -120,18 +135,22 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
     </td>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>GardenSewa</h3>
-      <p>Product designed end to end, from user research and wireframes to the final interface</p>
+      <p>A product I designed end to end.</p>
+      <p><b>Result:</b> shipped as a live product at gardensewa.com.</p>
+      <p><b>Built &amp; learned:</b> owning the whole design process, from first screens to the final interface.</p>
       <p>
         <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
         <img src="https://img.shields.io/badge/UI%2FUX-A259FF?style=flat-square"/>
       </p>
-      <a href="https://www.ina.com.np/portfolio.html">See the case study →</a>
+      <a href="https://www.gardensewa.com/">Visit GardenSewa →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>Final Year Project</h3>
-      <p>Full-stack mobile app with admin, backend and frontend modules, built as the BSc Computing capstone</p>
+      <p>Full-stack mobile app with admin, backend and frontend modules, built as the BSc Computing capstone.</p>
+      <p><b>Result:</b> three connected modules (admin, backend, frontend) delivered as one working app.</p>
+      <p><b>Built &amp; learned:</b> structuring a full-stack app so each module does one job.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
@@ -141,7 +160,9 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
     </td>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>Movie Website</h3>
-      <p>Movie browsing platform with live API integration, search functionality and responsive design</p>
+      <p>Movie browsing platform with live API integration, search and responsive design.</p>
+      <p><b>Result:</b> real movie data loads live from a REST API and works on any screen size.</p>
+      <p><b>Built &amp; learned:</b> fetching and displaying API data in React, building search, and responsive layouts.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/REST_API-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
@@ -152,7 +173,9 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
   <tr>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>Flutter Puzzle Game</h3>
-      <p>Interactive cross-platform sliding puzzle game with smooth UI and state management</p>
+      <p>Interactive cross-platform sliding puzzle game with smooth UI.</p>
+      <p><b>Result:</b> one Flutter codebase that runs across platforms.</p>
+      <p><b>Built &amp; learned:</b> managing game state in Flutter and keeping the UI smooth.</p>
       <p>
         <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
@@ -161,7 +184,9 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
     </td>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>To-Do List App</h3>
-      <p>Task management app built with React state management and localStorage persistence</p>
+      <p>Task management app with React state management.</p>
+      <p><b>Result:</b> tasks are saved in the browser, so they are still there when you come back.</p>
+      <p><b>Built &amp; learned:</b> React state, and saving data with localStorage.</p>
       <p>
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/localStorage-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
@@ -172,7 +197,9 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
   <tr>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>Personal Journal App</h3>
-      <p>Cross-platform journaling app with CRUD operations running on Windows, Android and iOS</p>
+      <p>Cross-platform journaling app with full CRUD (create, read, update, delete).</p>
+      <p><b>Result:</b> one .NET MAUI codebase running on Windows, Android and iOS.</p>
+      <p><b>Built &amp; learned:</b> cross-platform app development with .NET MAUI and C#.</p>
       <p>
         <img src="https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
         <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
@@ -181,7 +208,9 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
     </td>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>Kumari Cinemas</h3>
-      <p>Cinema booking web app with movie listings, scheduling and ticket management</p>
+      <p>Cinema booking web app with movie listings, scheduling and ticket management.</p>
+      <p><b>Result:</b> listings, show scheduling and ticketing handled in one web app.</p>
+      <p><b>Built &amp; learned:</b> building a web app on ASP.NET with C# and a SQL database.</p>
       <p>
         <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
         <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
@@ -227,13 +256,16 @@ Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio
   </a>
 </p>
 
-**Other**
+**Islington College**
 
-<!-- TODO: wrap each badge in a link to your real Udemy / Coursera certificate URL -->
 <p align="left">
-  <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/udemy-flutter-dart.svg" width="130"/>
+  <a href="https://www.udemy.com/certificate/">
+    <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/udemy-flutter-dart.svg" width="130"/>
+  </a>
   &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/coursera-dsa.svg" width="130"/>
+  <a href="https://www.coursera.org/search?query=data+structures+and+algorithms">
+    <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/coursera-dsa.svg" width="130"/>
+  </a>
 </p>
 
 ---
