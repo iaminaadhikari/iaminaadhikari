@@ -1,7 +1,14 @@
 <h1 align="center">Ina Adhikari</h1>
-<h3 align="center">Computing Undergraduate · UI/UX Designer · Full-Stack Developer</h3>
+<h3 align="center">UI/UX Designer · Full-Stack Developer · Computing Graduate</h3>
 
 <p align="center">
+  Designs in Figma, builds in code. From wireframe to working app.
+</p>
+
+<p align="center">
+  <a href="https://ina.com.np/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20Play%20Ina's%20Road-0C6B3D?style=for-the-badge&logoColor=white"/>
+  </a>
   <a href="https://www.ina.com.np/portfolio.html">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
@@ -13,15 +20,43 @@
   </a>
 </p>
 
+<p align="center">
+  <b>Open to full-time roles and freelance projects</b> · UI/UX design · Frontend · Full-stack · Based in Bhaktapur, Nepal
+</p>
+
 ---
 
 ## About Me
 
-- BSc (Hons) Computing student at Islington College × London Metropolitan University
-- Former UI/UX Designer at Sriyog Consulting, where I built interfaces for real web and mobile products
-- I bridge design and development, from Figma wireframes to working React apps
-- Currently learning Next.js and deepening my full-stack skills
-- Based in Bhaktapur, Nepal
+- BSc (Hons) Computing graduate, **First Class Honours**, Islington College × London Metropolitan University
+- **Islington Hackathon 2026 winner**
+- Former UI/UX Designer at **Sriyog Consulting**, where I built interfaces for real web and mobile products
+- Designed **GardenSewa** end to end, from research and wireframes to the final UI
+- Hold **4 AWS certifications** across cloud, data engineering and machine learning
+- I bridge design and development, from Figma wireframes to working React and Flutter apps
+- Currently deepening my Next.js and full-stack skills
+
+---
+
+## Play My Portfolio
+
+My portfolio is a game. Steer through the road, dodge the traffic, and collect 7 stars to unlock it.
+
+<p align="center">
+  <a href="https://ina.com.np/">
+    <img src="https://img.shields.io/badge/%E2%96%B6%20START%20ENGINE-ffc400?style=for-the-badge&logoColor=black&labelColor=111111"/>
+  </a>
+</p>
+
+<!-- Optional: record a short GIF of the game, save it as assets/ina-road.gif in this repo, then remove these comment marks:
+<p align="center">
+  <a href="https://ina.com.np/">
+    <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/ina-road.gif" width="320" alt="Ina's Road gameplay"/>
+  </a>
+</p>
+-->
+
+Short on time? [Skip straight to the portfolio](https://www.ina.com.np/portfolio.html).
 
 ---
 
@@ -51,6 +86,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/dart/dart-original.svg" width="40" height="40" />
 </p>
 
+**Cloud**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" height="40" />
+</p>
+
 **Design & Tools**
 
 <p>
@@ -66,6 +107,27 @@
 ## Featured Projects
 
 <table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="50%" valign="top" style="padding: 12px;">
+      <h3>Ina's Road (this portfolio)</h3>
+      <p>A playable portfolio: a canvas racing game with sound, haptics, touch controls and a 60/120Hz-safe game loop that unlocks my work</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+        <img src="https://img.shields.io/badge/Canvas-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+        <img src="https://img.shields.io/badge/Web_Audio-0C6B3D?style=flat-square"/>
+      </p>
+      <a href="https://ina.com.np/">Play it →</a> · <a href="https://github.com/iaminaadhikari/inaadhikariportfolio">Code →</a>
+    </td>
+    <td width="50%" valign="top" style="padding: 12px;">
+      <h3>GardenSewa</h3>
+      <p>Product designed end to end, from user research and wireframes to the final interface</p>
+      <p>
+        <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"/>
+        <img src="https://img.shields.io/badge/UI%2FUX-A259FF?style=flat-square"/>
+      </p>
+      <a href="https://www.ina.com.np/portfolio.html">See the case study →</a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top" style="padding: 12px;">
       <h3>Final Year Project</h3>
@@ -132,17 +194,14 @@
 
 ---
 
-## GitHub Stats
+## Highlights
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iaminaadhikari&layout=compact&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" width="48%"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=iaminaadhikari&theme=tokyonight&hide_border=true" width="60%"/>
-</p>
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iaminaadhikari&theme=tokyonight" width="98%"/>
-</p>
+| | |
+|---|---|
+| **Islington Hackathon 2026** | Winner |
+| **BSc (Hons) Computing** | First Class Honours, Islington College × London Metropolitan University |
+| **Sriyog Consulting** | UI/UX Designer on real web and mobile products |
+| **AWS** | 4 certifications: Cloud Foundations, Data Engineering, ML Foundations, ML for NLP |
 
 ---
 
@@ -170,18 +229,48 @@
 
 **Other**
 
+<!-- TODO: wrap each badge in a link to your real Udemy / Coursera certificate URL -->
 <p align="left">
-  <a href="https://www.udemy.com/certificate/">
-    <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/udemy-flutter-dart.svg" width="130"/>
-  </a>
+  <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/udemy-flutter-dart.svg" width="130"/>
   &nbsp;&nbsp;
-  <a href="https://www.coursera.org/search?query=data+structures+and+algorithms">
-    <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/coursera-dsa.svg" width="130"/>
-  </a>
+  <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/main/assets/badges/coursera-dsa.svg" width="130"/>
 </p>
-
-
 
 ---
 
-<p align="center">Open to jobs, collaborations, and entry-level opportunities.</p>
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iaminaadhikari&layout=compact&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" width="48%"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=iaminaadhikari&theme=tokyonight&hide_border=true" width="60%"/>
+</p>
+
+### Eat my contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/github-snake.svg"/>
+    <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/github-snake.svg"/>
+  </picture>
+</p>
+
+---
+
+## Let's Work Together
+
+I'm open to **entry-level roles** and **freelance projects** in UI/UX design, frontend and full-stack development.
+
+<p align="center">
+  <a href="mailto:inaadhikari78@gmail.com">
+    <img src="https://img.shields.io/badge/Email%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://linkedin.com/in/ina-adhikari-555618311">
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://www.ina.com.np/portfolio.html">
+    <img src="https://img.shields.io/badge/See%20my%20work-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white"/>
+  </a>
+</p>
