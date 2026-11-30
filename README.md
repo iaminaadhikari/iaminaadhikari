@@ -1,129 +1,160 @@
+<a id="readme-top"></a>
+
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Ina Adhikari: UI/UX Designer, Full-Stack Developer, Hackathon Winner. A red car drives past prayer flags and the Himalayas."/>
+  <img src="assets/banner-top.svg" width="100%" alt="Ina Adhikari: UI/UX Designer, Frontend Developer and Hackathon Winner from Bhaktapur, Nepal"/>
 </p>
 
 <p align="center">
-  <a href="https://ina.com.np/"><b>▶ Play the game</b></a> &nbsp;·&nbsp;
+  <img src="assets/typing.svg" width="640" alt="Hackathon Winner, UI/UX Designer, Frontend Developer"/>
+</p>
+
+<p align="center">
+  <a href="https://ina.com.np/"><b>▶ Play my portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://www.ina.com.np/portfolio.html">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/ina-adhikari-555618311">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:inaadhikari78@gmail.com">Email</a>
-  <!-- RESUME LINK: paste your CV PDF link below, then delete the two comment marks at the ends of this block
-  &nbsp;·&nbsp; <a href="YOUR_CV_PDF_LINK">Resume</a>
-  -->
+  <a href="mailto:inaadhikari78@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="Ina_Adhikari_CV.pdf">CV</a>
 </p>
 
-<p align="center"><sub>7 gold stars are hidden on this page. Can you find them all?</sub></p>
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/divider-road.svg" width="100%" alt=""/>
+> [!NOTE]
+> **hey, I'm Ina 👋** (or namaste!)
+>
+> I'm a UI/UX designer and developer from Bhaktapur, Nepal. I design in Figma and then build it in code, so what I draw is what actually ships.
+>
+> I just finished my BSc (Hons) Computing at Islington College × London Metropolitan University with **First Class Honours**, and I won **Islington Hackathon 2026** along the way ✨ Before that, I was a UI/UX designer at **Sriyog Consulting**, shaping interfaces for real web and mobile products. [**GardenSewa**](https://www.gardensewa.com/) is the one I designed from start to finish.
+>
+> I'm looking for my first full-time role, and I'm open to freelance projects too.
 
-<img src="assets/sign-about.svg" alt="About me"/>
+> [!NOTE]
+> **what I'm up to right now 🌱**
+>
+> - learning **Node.js** and **Python**
+> - building an **AI Resume and Cover Letter** tool
+> - building a **Finance Locking App**
 
-Namaste! I'm Ina, a UI/UX designer and developer from Bhaktapur, Nepal. I design in Figma and then build it in code, so what I draw is what actually ships.
+<p align="right"><a href="#readme-top">↑ back to top</a></p>
 
-I just finished my BSc (Hons) Computing at Islington College × London Metropolitan University with **First Class Honours**, and I won the **Islington Hackathon 2026** along the way. Before that, I was a UI/UX designer at **Sriyog Consulting**, shaping interfaces for real web and mobile products. [**GardenSewa**](https://www.gardensewa.com/) is the one I designed from start to finish.
-
-I'm looking for my first full-time role, and I'm also open to freelance projects.
-
-<img src="assets/plate-currently.svg" alt="Currently"/>
-
-- Learning **Node.js**, **Python** and **database administration (DBA)**
-- Building an **AI-powered Resume and Cover Letter** tool
-
-<p align="right"><a href="https://ina.com.np/" title="Star 1 of 7: you found the game"><img src="assets/star.svg" width="22" alt="★"/></a></p>
-
-<img src="assets/divider-flags.svg" width="100%" alt=""/>
-
-<img src="assets/sign-play.svg" alt="Play my portfolio"/>
+<img src="assets/sections/play.svg" width="100%" alt="Scene 02: Play my portfolio"/>
 
 <table>
   <tr>
     <td width="270" valign="middle">
-      <a href="https://ina.com.np/"><img src="assets/ina-road.gif" width="250" alt="Ina's Road gameplay: a red car dodging traffic and collecting stars"/></a>
+      <a href="https://ina.com.np/"><img src="assets/ina-road.gif" width="250" alt="Ina's Road gameplay preview"/></a>
     </td>
     <td valign="middle">
-      Instead of a normal portfolio page, I built a game. Drive down the road, dodge the traffic, and collect <b>7 stars</b>. Each star reveals a little something about me, and the finish line unlocks my work.<br><br>
+      Instead of a normal portfolio page, I built a little game. Collect <b>7 stars</b>, each one tells you something about me, and the finish line unlocks my work.<br><br>
       It runs on desktop and phones (swipe to steer, swipe up to jump).<br><br>
-      <a href="https://ina.com.np/"><b>▶ Start the engine</b></a> &nbsp;·&nbsp; <a href="https://www.ina.com.np/portfolio.html">Skip to the portfolio</a>
+      <a href="https://ina.com.np/"><b>▶ Start the game</b></a> &nbsp;·&nbsp; <a href="https://www.ina.com.np/portfolio.html">Skip to the portfolio</a>
     </td>
   </tr>
 </table>
 
-<p align="right"><a href="https://www.ina.com.np/portfolio.html" title="Star 2 of 7: the portfolio itself"><img src="assets/star.svg" width="22" alt="★"/></a></p>
+<p align="center">
+  <img src="assets/scenes/star-scene.svg" width="100%" alt="A small animated scene where a little blob collects seven stars"/>
+</p>
 
-<img src="assets/divider-road.svg" width="100%" alt=""/>
+<img src="assets/sections/hackathon.svg" width="100%" alt="Scene 03: Hackathon win"/>
 
-<img src="assets/sign-stack.svg" alt="Tech stack"/>
+<a href="https://caffeinated-chaos.vercel.app/"><img src="assets/cards/hackathon.svg" width="100%" alt="Winner, Islington Hackathon 2026, 1st place among 36 teams. Team Caffeinated Chaos."/></a>
 
-<img src="assets/stack-boards.svg" width="100%" alt="Tech stack: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Flutter, Node.js, Python, Java, MySQL, .NET, C#, Dart, AWS, Figma, Adobe XD, Git, GitHub, VS Code"/>
+I joined Islington Hackathon 2026 with my team **Caffeinated Chaos**, and we took **1st place out of 36 teams** in 24 hours 🏆 I worked on the database and the frontend. [See the live site →](https://caffeinated-chaos.vercel.app/)
 
-<p align="right"><a href="https://github.com/iaminaadhikari?tab=repositories" title="Star 3 of 7: everything I've built"><img src="assets/star.svg" width="22" alt="★"/></a></p>
+<p align="right"><a href="#readme-top">↑ back to top</a></p>
 
-<img src="assets/divider-flags.svg" width="100%" alt=""/>
+<img src="assets/sections/toolbox.svg" width="100%" alt="Scene 04: Toolbox"/>
 
-<img src="assets/sign-projects.svg" alt="Projects"/>
+<img src="assets/cards/toolbox.svg" width="100%" alt="Toolbox: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Flutter, Node.js, Python, Java, Dart, C#, .NET, MySQL, AWS, Figma, Adobe XD, Git, GitHub, VS Code"/>
 
-### Main stage
+<img src="assets/sections/projects.svg" width="100%" alt="Scene 05: Projects"/>
 
-**Ina's Road** is this whole portfolio, built as a game. It runs at the same speed on 60Hz and 120Hz screens and has touch controls for phones. Building it taught me how fixed-timestep game loops work, how to make sounds in code with Web Audio, and how to make swipe controls feel forgiving. &nbsp;[Play it](https://ina.com.np/) · [Code](https://github.com/iaminaadhikari/inaadhikariportfolio)
+### Featured
 
-**GardenSewa** is a product I designed end to end, and it's live at [gardensewa.com](https://www.gardensewa.com/). It taught me what it means to own the whole design process, from the first screens to the final interface.
+<table>
+  <tr>
+    <td width="400" valign="top"><a href="https://ina.com.np/"><img src="assets/projects/inas-road.svg" width="400" alt="Ina's Road"/></a></td>
+    <td valign="middle"><b>Ina's Road</b> is this whole portfolio, built as a game. It runs at the same speed on 60Hz and 120Hz screens and has touch controls for phones. Building it taught me how fixed-timestep game loops work, how to make sounds in code with Web Audio, and how to make swipe controls feel forgiving.<br><br><a href="https://ina.com.np/">Play it</a> · <a href="https://github.com/iaminaadhikari/inaadhikariportfolio">Code</a></td>
+  </tr>
+  <tr>
+    <td width="400" valign="top"><a href="https://www.gardensewa.com/"><img src="assets/projects/gardensewa.svg" width="400" alt="GardenSewa"/></a></td>
+    <td valign="middle"><b>GardenSewa</b> is a product I designed end to end, and it's live at <a href="https://www.gardensewa.com/">gardensewa.com</a>. It taught me what it means to own the whole design process, from the first screens to the final interface.</td>
+  </tr>
+</table>
 
-### The garage
+### More builds
 
-- **[Final Year Project](https://github.com/iaminaadhikari/Final-Year-Project)**: my BSc capstone, a full-stack mobile app with admin, backend and frontend modules working as one app. I learned to give each module one clear job. `Flutter · Dart · JavaScript`
-- **[Movie Website](https://github.com/iaminaadhikari/Movie-Website-React-)**: browse movies with live data from a REST API, search, and a layout that works on any screen. I learned to fetch and show API data in React. `React · REST API`
-- **[Flutter Puzzle Game](https://github.com/iaminaadhikari/Flutter_Puzzle_Game)**: a sliding puzzle from one cross-platform codebase. I learned to manage game state in Flutter and keep the UI smooth. `Flutter · Dart`
-- **[To-Do List App](https://github.com/iaminaadhikari/To-do-list-React-)**: tasks stay saved after you close the tab. I learned React state and saving data with localStorage. `React · localStorage`
-- **[Personal Journal App](https://github.com/iaminaadhikari/PersonalJournalApplication)**: one codebase running on Windows, Android and iOS, with full create, read, update and delete. I learned cross-platform apps with .NET MAUI. `.NET MAUI · C#`
-- **[Kumari Cinemas](https://github.com/iaminaadhikari/DataandWeb)**: movie listings, show scheduling and ticket management in one web app. I learned to build on ASP.NET with a SQL database. `ASP.NET · C# · SQL`
+<table>
+  <tr>
+    <td width="400" valign="top"><a href="https://github.com/iaminaadhikari/Final-Year-Project"><img src="assets/projects/final-year-project.svg" width="400" alt="Final Year Project"/></a></td>
+    <td valign="middle"><b>Final Year Project</b>: my BSc capstone, a full-stack mobile app with admin, backend and frontend modules working as one app. I learned to give each module one clear job.</td>
+  </tr>
+  <tr>
+    <td width="400" valign="top"><a href="https://github.com/iaminaadhikari/Movie-Website-React-"><img src="assets/projects/movie-website.svg" width="400" alt="Movie Website"/></a></td>
+    <td valign="middle"><b>Movie Website</b>: browse movies with live data from a REST API, search, and a layout that works on any screen. I learned to fetch and show API data in React.</td>
+  </tr>
+  <tr>
+    <td width="400" valign="top"><a href="https://github.com/iaminaadhikari/Flutter_Puzzle_Game"><img src="assets/projects/flutter-puzzle.svg" width="400" alt="Flutter Puzzle Game"/></a></td>
+    <td valign="middle"><b>Flutter Puzzle Game</b>: a sliding puzzle from one cross-platform codebase. I learned to manage game state in Flutter and keep the UI smooth.</td>
+  </tr>
+  <tr>
+    <td width="400" valign="top"><a href="https://github.com/iaminaadhikari/To-do-list-React-"><img src="assets/projects/todo-list.svg" width="400" alt="To-Do List App"/></a></td>
+    <td valign="middle"><b>To-Do List App</b>: tasks stay saved after you close the tab. I learned React state and saving data with localStorage.</td>
+  </tr>
+  <tr>
+    <td width="400" valign="top"><a href="https://github.com/iaminaadhikari/PersonalJournalApplication"><img src="assets/projects/personal-journal.svg" width="400" alt="Personal Journal App"/></a></td>
+    <td valign="middle"><b>Personal Journal App</b>: one codebase running on Windows, Android and iOS, with full create, read, update and delete. I learned cross-platform apps with .NET MAUI.</td>
+  </tr>
+  <tr>
+    <td width="400" valign="top"><a href="https://github.com/iaminaadhikari/DataandWeb"><img src="assets/projects/kumari-cinemas.svg" width="400" alt="Kumari Cinemas"/></a></td>
+    <td valign="middle"><b>Kumari Cinemas</b>: movie listings, show scheduling and ticket management in one web app. I learned to build on ASP.NET with a SQL database.</td>
+  </tr>
+</table>
 
-<p align="right"><a href="https://www.gardensewa.com/" title="Star 4 of 7: GardenSewa"><img src="assets/star.svg" width="22" alt="★"/></a></p>
+<p align="right"><a href="#readme-top">↑ back to top</a></p>
 
-<img src="assets/divider-road.svg" width="100%" alt=""/>
-
-<img src="assets/sign-trophies.svg" alt="Trophy shelf"/>
+<img src="assets/sections/certs.svg" width="100%" alt="Scene 06: Certificates"/>
 
 **Amazon Web Services**
 
 <p>
-  <a href="https://www.credly.com/badges/b8837db7-83de-4abe-bd82-80467acf9c1b/public_url"><img src="assets/trophy-aws-cloud.svg" width="130" alt="AWS Cloud Foundations"/></a><a href="https://www.credly.com/badges/95410a51-f696-43b2-a756-afbe87b0628e/public_url"><img src="assets/trophy-aws-data.svg" width="130" alt="AWS Data Engineering"/></a><a href="https://www.credly.com/badges/9c88cc03-ed49-4fe1-a5c7-37ee6cc38da7/public_url"><img src="assets/trophy-aws-ml.svg" width="130" alt="AWS Machine Learning Foundations"/></a><a href="https://www.credly.com/badges/7f9ba3d6-dc20-4459-8c77-9c4e2034e855/public_url"><img src="assets/trophy-aws-nlp.svg" width="130" alt="AWS Machine Learning for NLP"/></a>
+  <a href="https://www.credly.com/badges/b8837db7-83de-4abe-bd82-80467acf9c1b/public_url"><img src="assets/certs/aws-cloud.svg" width="150" alt="AWS Cloud Foundations"/></a>
+  <a href="https://www.credly.com/badges/95410a51-f696-43b2-a756-afbe87b0628e/public_url"><img src="assets/certs/aws-data.svg" width="150" alt="AWS Data Engineering"/></a>
+  <a href="https://www.credly.com/badges/9c88cc03-ed49-4fe1-a5c7-37ee6cc38da7/public_url"><img src="assets/certs/aws-ml.svg" width="150" alt="AWS Machine Learning Foundations"/></a>
+  <a href="https://www.credly.com/badges/7f9ba3d6-dc20-4459-8c77-9c4e2034e855/public_url"><img src="assets/certs/aws-nlp.svg" width="150" alt="AWS Machine Learning for NLP"/></a>
 </p>
 
 **Islington College**
 
 <p>
-  <img src="assets/trophy-flutter.svg" width="130" alt="Flutter and Dart"/><img src="assets/trophy-dsa.svg" width="130" alt="Data Structures and Algorithms"/>
+  <img src="assets/certs/flutter.svg" width="150" alt="Flutter and Dart"/>
+  <img src="assets/certs/dsa.svg" width="150" alt="Data Structures and Algorithms"/>
 </p>
 
-<p align="right"><a href="https://linkedin.com/in/ina-adhikari-555618311" title="Star 5 of 7: let's connect"><img src="assets/star.svg" width="22" alt="★"/></a></p>
+<img src="assets/sections/stats.svg" width="100%" alt="Scene 07: Stats"/>
 
-<img src="assets/divider-flags.svg" width="100%" alt=""/>
-
-<img src="assets/sign-activity.svg" alt="GitHub activity"/>
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iaminaadhikari&layout=compact&hide_border=true&count_private=true&cache_seconds=1800&bg_color=0b1f33&title_color=ffc400&text_color=f4f1e8" width="48%" alt="Most used languages"/>
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=iaminaadhikari&hide_border=true&background=0b1f33&ring=ffc400&fire=d6242b&currStreakNum=f4f1e8&sideNums=f4f1e8&currStreakLabel=ffc400&sideLabels=ffc400&dates=9fb3c8" width="48%" alt="Contribution streak"/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/stats.svg" width="100%" alt="My project count and most used languages"/>
 </p>
 
-My contribution graph is a racetrack, and a red car is eating the days:
+psst... the little snake below munches on my contribution graph every day 🐍
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/github-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/github-snake.svg"/>
-    <img alt="A red snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/github-snake.svg"/>
+    <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/iaminaadhikari/iaminaadhikari/output/github-snake.svg"/>
   </picture>
 </p>
 
-<p align="right"><a href="https://github.com/iaminaadhikari/inaadhikariportfolio" title="Star 6 of 7: the code behind the game"><img src="assets/star.svg" width="22" alt="★"/></a></p>
+<p align="right"><a href="#readme-top">↑ back to top</a></p>
 
-<img src="assets/divider-road.svg" width="100%" alt=""/>
+<img src="assets/sections/contact.svg" width="100%" alt="Scene 08: Let's work together"/>
 
-<img src="assets/sign-contact.svg" alt="Let's work together"/>
+If you've got a junior role open for someone who can both design the screen and build it, or a project that needs that mix, I'd love to hear from you. Email is the fastest way to reach me 💌
 
-If you have a junior role open for someone who can both design the screen and build it, or a project that needs that mix, I'd love to hear from you. Email is the fastest way to reach me.
+**[inaadhikari78@gmail.com](mailto:inaadhikari78@gmail.com)** &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/ina-adhikari-555618311) &nbsp;·&nbsp; [Portfolio](https://www.ina.com.np/portfolio.html) &nbsp;·&nbsp; [CV](Ina_Adhikari_CV.pdf)
 
-**[inaadhikari78@gmail.com](mailto:inaadhikari78@gmail.com)** &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/ina-adhikari-555618311) &nbsp;·&nbsp; [Portfolio](https://www.ina.com.np/portfolio.html)
+<img src="assets/banner-bottom.svg" width="100%" alt="End credits: Thanks for scrolling. Let's make something good together."/>
 
-<p align="right"><a href="mailto:inaadhikari78@gmail.com" title="Star 7 of 7: you found them all. Say hello!"><img src="assets/star.svg" width="22" alt="★"/></a></p>
+<p align="center"><a href="#readme-top">↑ back to top</a></p>
