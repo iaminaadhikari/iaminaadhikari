@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 144" width="900" height="144" role="img" aria-label="Toolbox: HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind, Flutter, Node.js, Python, Java, Dart, C#, .NET, MySQL, AWS, Figma, Adobe XD, Git, GitHub, VS Code">
+<style>
+:root{--bg:#FBF6F2;--tx:#5A4A42;--ln:#E4D8D2}
+@media (prefers-color-scheme:dark){:root{--bg:#1F1A26;--tx:#F4EAF0;--ln:#3A3244}}
+text{font-family:Georgia,'Times New Roman',serif}
+.bg{fill:var(--bg)}.tx{fill:var(--tx)}.ln{fill:none;stroke:var(--ln);stroke-width:1.5}.s{stop-color:var(--bg)}
+.a,.b,.c,.d,.e,.f{fill-opacity:.38;stroke-opacity:.9;stroke-width:1.5}
+.a{fill:#DDAFC2;stroke:#DDAFC2}.b{fill:#BDA9D8;stroke:#BDA9D8}.c{fill:#E9D99F;stroke:#E9D99F}
+.d{fill:#B9CDBB;stroke:#B9CDBB}.e{fill:#C5D6E8;stroke:#C5D6E8}.f{fill:#C9B9B0;stroke:#C9B9B0}
+</style>
+<defs>
+<clipPath id="c"><rect width="900" height="144" rx="20"/></clipPath>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" class="s" stop-opacity="1"/><stop offset=".07" class="s" stop-opacity="0"/><stop offset=".93" class="s" stop-opacity="0"/><stop offset="1" class="s" stop-opacity="1"/></linearGradient>
+<g id="r1" class="tx" text-anchor="middle" font-size="15">
+<g transform="translate(0 0)"><rect class="a" width="66" height="34" rx="17"/><text x="33" y="22">HTML</text></g>
+<g transform="translate(78 0)"><rect class="b" width="58" height="34" rx="17"/><text x="29" y="22">CSS</text></g>
+<g transform="translate(148 0)"><rect class="c" width="114" height="34" rx="17"/><text x="57" y="22">JavaScript</text></g>
+<g transform="translate(274 0)"><rect class="d" width="114" height="34" rx="17"/><text x="57" y="22">TypeScript</text></g>
+<g transform="translate(400 0)"><rect class="e" width="74" height="34" rx="17"/><text x="37" y="22">React</text></g>
+<g transform="translate(486 0)"><rect class="f" width="90" height="34" rx="17"/><text x="45" y="22">Next.js</text></g>
+<g transform="translate(588 0)"><rect class="a" width="98" height="34" rx="17"/><text x="49" y="22">Tailwind</text></g>
+<g transform="translate(698 0)"><rect class="b" width="90" height="34" rx="17"/><text x="45" y="22">Flutter</text></g>
+<g transform="translate(800 0)"><rect class="c" width="90" height="34" rx="17"/><text x="45" y="22">Node.js</text></g>
+<g transform="translate(902 0)"><rect class="d" width="82" height="34" rx="17"/><text x="41" y="22">Python</text></g>
+<g transform="translate(996 0)"><rect class="e" width="66" height="34" rx="17"/><text x="33" y="22">Java</text></g>
+</g>
+<g id="r2" class="tx" text-anchor="middle" font-size="15">
+<g transform="translate(0 0)"><rect class="e" width="66" height="34" rx="17"/><text x="33" y="22">Dart</text></g>
+<g transform="translate(78 0)"><rect class="a" width="50" height="34" rx="17"/><text x="25" y="22">C#</text></g>
+<g transform="translate(140 0)"><rect class="b" width="66" height="34" rx="17"/><text x="33" y="22">.NET</text></g>
+<g transform="translate(218 0)"><rect class="c" width="74" height="34" rx="17"/><text x="37" y="22">MySQL</text></g>
+<g transform="translate(304 0)"><rect class="d" width="58" height="34" rx="17"/><text x="29" y="22">AWS</text></g>
+<g transform="translate(374 0)"><rect class="f" width="74" height="34" rx="17"/><text x="37" y="22">Figma</text></g>
+<g transform="translate(460 0)"><rect class="a" width="98" height="34" rx="17"/><text x="49" y="22">Adobe XD</text></g>
+<g transform="translate(570 0)"><rect class="b" width="58" height="34" rx="17"/><text x="29" y="22">Git</text></g>
+<g transform="translate(640 0)"><rect class="c" width="82" height="34" rx="17"/><text x="41" y="22">GitHub</text></g>
+<g transform="translate(734 0)"><rect class="e" width="90" height="34" rx="17"/><text x="45" y="22">VS Code</text></g>
+</g>
+</defs>
+<g clip-path="url(#c)">
+<rect class="bg" width="900" height="144"/>
+<g transform="translate(0 24)"><g>
+<animateTransform attributeName="transform" type="translate" from="0 0" to="-1074 0" dur="32s" repeatCount="indefinite"/>
+<use href="#r1"/><use href="#r1" x="1074"/>
+</g></g>
+<g transform="translate(0 86)"><g>
+<animateTransform attributeName="transform" type="translate" from="-836 0" to="0 0" dur="28s" repeatCount="indefinite"/>
+<use href="#r2"/><use href="#r2" x="836"/><use href="#r2" x="1672"/>
+</g></g>
+<rect width="900" height="144" fill="url(#fade)"/>
+</g>
+<rect class="ln" x="1" y="1" width="898" height="142" rx="19"/>
+</svg>
