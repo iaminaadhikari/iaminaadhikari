@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="presentation" aria-hidden="true">
+<defs>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#DDAFC2" stop-opacity="0"/><stop offset=".25" stop-color="#DDAFC2"/><stop offset=".5" stop-color="#BDA9D8"/><stop offset=".75" stop-color="#C5D6E8"/><stop offset="1" stop-color="#C5D6E8" stop-opacity="0"/></linearGradient>
+<path id="s" d="M0,-12 L3,-3 L12,0 L3,3 L0,12 L-3,3 L-12,0 L-3,-3Z"/>
+</defs>
+<rect x="0" y="11" width="900" height="2" rx="1" fill="url(#l)"/>
+<use href="#s" transform="translate(450 12)" fill="#E9D99F"><animate attributeName="opacity" values=".4;1;.4" dur="3s" repeatCount="indefinite"/></use>
+<use href="#s" transform="translate(412 12) scale(.5)" fill="#DDAFC2"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></use>
+<use href="#s" transform="translate(488 12) scale(.5)" fill="#B9CDBB"><animate attributeName="opacity" values="1;.4;1" dur="3s" repeatCount="indefinite"/></use>
+</svg>
