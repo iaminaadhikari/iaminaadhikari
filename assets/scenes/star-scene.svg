@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" role="img" aria-label="A small animated scene where a little blob collects seven stars">
+<style>text{font-family:Georgia,'Times New Roman',serif}</style>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2D2440"/><stop offset="1" stop-color="#1F1A26"/></linearGradient>
+<radialGradient id="r" cx=".5" cy="1" r=".8"><stop offset="0" stop-color="#BDA9D8" stop-opacity=".35"/><stop offset="1" stop-color="#BDA9D8" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="900" height="240" rx="22"/></clipPath>
+<path id="st" d="M0,-15 L4.5,-5 L15,-4 L7,3.5 L9.5,14 L0,8.5 L-9.5,14 L-7,3.5 L-15,-4 L-4.5,-5Z"/>
+</defs>
+<g clip-path="url(#c)">
+<rect width="900" height="240" fill="url(#g)"/>
+<rect width="900" height="240" fill="url(#r)"/>
+<g fill="#FFF8FB">
+<circle cx="60" cy="50" r="1.5" opacity=".6"><animate attributeName="opacity" values=".2;.8;.2" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="170" cy="190" r="1.5" opacity=".6"><animate attributeName="opacity" values=".2;.8;.2" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="390" cy="45" r="1.5" opacity=".6"><animate attributeName="opacity" values=".2;.8;.2" dur="3.5s" repeatCount="indefinite"/></circle>
+<circle cx="610" cy="185" r="1.5" opacity=".6"><animate attributeName="opacity" values=".2;.8;.2" dur="4.5s" repeatCount="indefinite"/></circle>
+<circle cx="840" cy="55" r="1.5" opacity=".6"><animate attributeName="opacity" values=".2;.8;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+<circle cx="860" cy="170" r="1.5" opacity=".6"><animate attributeName="opacity" values=".2;.8;.2" dur="5s" repeatCount="indefinite"/></circle>
+</g>
+<g transform="translate(110 90)"><g fill="#E9D99F"><use href="#st"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.10;.13;.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9;1" keyTimes="0;.10;.13;.96;1" dur="14s" repeatCount="indefinite"/></g></g>
+<g transform="translate(220 140)"><g fill="#DDAFC2"><use href="#st"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.21;.24;.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9;1" keyTimes="0;.21;.24;.96;1" dur="14s" repeatCount="indefinite"/></g></g>
+<g transform="translate(330 80)"><g fill="#C5D6E8"><use href="#st"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.32;.35;.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9;1" keyTimes="0;.32;.35;.96;1" dur="14s" repeatCount="indefinite"/></g></g>
+<g transform="translate(440 135)"><g fill="#B9CDBB"><use href="#st"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.43;.46;.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9;1" keyTimes="0;.43;.46;.96;1" dur="14s" repeatCount="indefinite"/></g></g>
+<g transform="translate(550 75)"><g fill="#BDA9D8"><use href="#st"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.54;.57;.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9;1" keyTimes="0;.54;.57;.96;1" dur="14s" repeatCount="indefinite"/></g></g>
+<g transform="translate(660 130)"><g fill="#E9D99F"><use href="#st"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.65;.68;.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9;1" keyTimes="0;.65;.68;.96;1" dur="14s" repeatCount="indefinite"/></g></g>
+<g transform="translate(770 85)"><g fill="#DDAFC2"><use href="#st"/><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.76;.79;.96;1" dur="14s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" values="1;1;1.9;1.9;1" keyTimes="0;.76;.79;.96;1" dur="14s" repeatCount="indefinite"/></g></g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="40 125;110 90;220 140;330 80;440 135;550 75;660 130;770 85;770 85" keyTimes="0;.10;.21;.32;.43;.54;.65;.76;1" dur="14s" repeatCount="indefinite"/>
+<circle r="12" fill="#DDAFC2"/>
+<circle cx="-8" cy="3" r="2.4" fill="#BDA9D8" opacity=".8"/><circle cx="8" cy="3" r="2.4" fill="#BDA9D8" opacity=".8"/>
+<circle cx="-4" cy="-2" r="1.8" fill="#1F1A26"/><circle cx="4" cy="-2" r="1.8" fill="#1F1A26"/>
+<path d="M-3,3 Q0,6 3,3" fill="none" stroke="#1F1A26" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+<circle cx="378" cy="200" r="4" fill="#E9D99F" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;.10;.11;.96;1" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="402" cy="200" r="4" fill="#DDAFC2" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;.21;.22;.96;1" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="426" cy="200" r="4" fill="#C5D6E8" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;.32;.33;.96;1" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="450" cy="200" r="4" fill="#B9CDBB" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;.43;.44;.96;1" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="474" cy="200" r="4" fill="#BDA9D8" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;.54;.55;.96;1" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="498" cy="200" r="4" fill="#E9D99F" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;.65;.66;.96;1" dur="14s" repeatCount="indefinite"/></circle>
+<circle cx="522" cy="200" r="4" fill="#DDAFC2" opacity=".25"><animate attributeName="opacity" values=".25;.25;1;1;.25" keyTimes="0;.76;.77;.96;1" dur="14s" repeatCount="indefinite"/></circle>
+<rect width="900" height="22" fill="#120F17"/>
+<rect y="218" width="900" height="22" fill="#120F17"/>
+<text x="450" y="15" text-anchor="middle" fill="#BBAEBB" font-size="10" letter-spacing="6">BONUS SCENE</text>
+<text x="450" y="234" text-anchor="middle" fill="#BBAEBB" font-size="10" letter-spacing="6">COLLECT THEM ALL</text>
+</g>
+</svg>
