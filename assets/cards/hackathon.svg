@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Winner, Islington Hackathon 2026. 1st place among 36 teams. Team Caffeinated Chaos.">
+<style>
+:root{--bg:#FBF6F2;--tx:#5A4A42;--sb:#7A6A62;--ln:#E4D8D2}
+@media (prefers-color-scheme:dark){:root{--bg:#1F1A26;--tx:#F4EAF0;--sb:#BBAEBB;--ln:#3A3244}}
+text{font-family:Georgia,'Times New Roman',serif}
+.bg{fill:var(--bg)}.tx{fill:var(--tx)}.sb{fill:var(--sb)}.ln{fill:none;stroke:var(--ln);stroke-width:1.5}
+</style>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9D99F"/><stop offset="1" stop-color="#DDAFC2"/></linearGradient>
+<linearGradient id="t" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6EAB5"/><stop offset="1" stop-color="#E9D99F"/></linearGradient>
+<clipPath id="c"><rect width="900" height="250" rx="22"/></clipPath>
+<path id="s" d="M0,-12 L3,-3 L12,0 L3,3 L0,12 L-3,3 L-12,0 L-3,-3Z"/>
+</defs>
+<g clip-path="url(#c)">
+<rect class="bg" width="900" height="250"/>
+<rect width="900" height="250" fill="url(#g)" opacity=".2"/>
+<circle cx="120" cy="125" r="96" fill="url(#g)" opacity=".5"/>
+</g>
+<rect class="ln" x="1" y="1" width="898" height="248" rx="21"/>
+<g transform="translate(120 128)">
+<path d="M-34,-36 C-58,-36 -56,-6 -32,-4" fill="none" stroke="#CDB96B" stroke-width="7" stroke-linecap="round"/>
+<path d="M34,-36 C58,-36 56,-6 32,-4" fill="none" stroke="#CDB96B" stroke-width="7" stroke-linecap="round"/>
+<path d="M-34,-46 H34 V-20 C34,2 20,16 0,16 C-20,16 -34,2 -34,-20 Z" fill="url(#t)" stroke="#4A3B34" stroke-opacity=".35" stroke-width="2"/>
+<rect x="-6" y="16" width="12" height="18" fill="#E9D99F" stroke="#4A3B34" stroke-opacity=".25" stroke-width="1.5"/>
+<rect x="-26" y="34" width="52" height="10" rx="4" fill="#BDA9D8"/>
+<rect x="-24" y="-42" width="8" height="40" rx="4" fill="#fff" opacity=".45"/>
+<use href="#s" transform="translate(4 -20) scale(1.2)" fill="#fff"><animate attributeName="opacity" values=".5;1;.5" dur="2.5s" repeatCount="indefinite"/></use>
+</g>
+<use href="#s" transform="translate(205 52)" fill="#E9D99F"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></use>
+<use href="#s" transform="translate(48 200) scale(.7)" fill="#BDA9D8"><animate attributeName="opacity" values="1;.3;1" dur="3.5s" repeatCount="indefinite"/></use>
+<rect x="250" y="40" width="300" height="26" rx="13" fill="#E9D99F"/>
+<text x="400" y="58" text-anchor="middle" font-size="12.5" font-weight="700" letter-spacing="2" fill="#4A3B34">WINNER · 1ST PLACE OF 36 TEAMS</text>
+<text x="250" y="118" class="tx" font-size="38" font-weight="700">Islington Hackathon 2026</text>
+<text x="250" y="150" class="sb" font-size="15">24-hour hackathon organized by Islington College WebDev Community</text>
+<text x="250" y="176" class="tx" font-size="15">Team Caffeinated Chaos · Database &amp; Frontend Developer</text>
+<rect x="250" y="196" width="320" height="30" rx="15" fill="none" stroke="#BDA9D8" stroke-width="2"/>
+<text x="410" y="216" text-anchor="middle" class="tx" font-size="13.5">Live site: caffeinated-chaos.vercel.app ↗</text>
+</svg>
