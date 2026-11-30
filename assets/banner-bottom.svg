@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="End credits: Thanks for scrolling. Let's make something good together.">
+<style>text{font-family:Georgia,'Times New Roman',serif}</style>
+<defs>
+<radialGradient id="r" cx=".5" cy="1" r=".9"><stop offset="0" stop-color="#BDA9D8" stop-opacity=".55"/><stop offset=".6" stop-color="#DDAFC2" stop-opacity=".15"/><stop offset="1" stop-color="#1F1A26" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1000" height="300" rx="18"/></clipPath>
+<path id="sp" d="M0,-10 L2.5,-2.5 L10,0 L2.5,2.5 L0,10 L-2.5,2.5 L-10,0 L-2.5,-2.5Z"/>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="300" fill="#1F1A26"/>
+<rect width="1000" height="300" fill="url(#r)"/>
+<use href="#sp" x="150" y="90" fill="#E9D99F"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></use>
+<use href="#sp" x="850" y="80" fill="#C5D6E8"><animate attributeName="opacity" values=".2;1;.2" dur="4s" begin="1s" repeatCount="indefinite"/></use>
+<use href="#sp" x="90" y="215" fill="#DDAFC2"><animate attributeName="opacity" values=".2;1;.2" dur="3.5s" begin="2s" repeatCount="indefinite"/></use>
+<use href="#sp" x="915" y="205" fill="#B9CDBB"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" begin=".5s" repeatCount="indefinite"/></use>
+<text x="500" y="88" text-anchor="middle" fill="#BBAEBB" font-size="12" letter-spacing="8">DIRECTED BY<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.04;.10;.93;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="500" y="134" text-anchor="middle" fill="#FFF4F9" font-size="40" font-weight="700" letter-spacing="4">Ina Adhikari<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.14;.20;.93;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="500" y="170" text-anchor="middle" fill="#C5D6E8" font-size="15" letter-spacing="3">Design · Code · a lot of coffee<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.24;.30;.93;1" dur="14s" repeatCount="indefinite"/></text>
+<text x="500" y="230" text-anchor="middle" fill="#E9D99F" font-size="21" font-style="italic">Thanks for scrolling. Let’s make something good together.<animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.36;.42;.93;1" dur="14s" repeatCount="indefinite"/></text>
+<rect width="1000" height="26" fill="#120F17"/>
+<rect y="274" width="1000" height="26" fill="#120F17"/>
+<text x="500" y="17" text-anchor="middle" fill="#BBAEBB" font-size="10" letter-spacing="6">END CREDITS</text>
+<text x="500" y="291" text-anchor="middle" fill="#BBAEBB" font-size="10" letter-spacing="5">© 2026 INA ADHIKARI · BHAKTAPUR, NEPAL</text>
+</g>
+</svg>
