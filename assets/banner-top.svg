@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Ina Adhikari, UI/UX Designer, Frontend Developer and Hackathon Winner">
+<style>
+:root{--bg:#FBF6F2;--tt:#4A3B34;--bar:#C9B9B0;--bt:#4A3B34;--vo:.9}
+@media (prefers-color-scheme:dark){:root{--bg:#1F1A26;--tt:#FFF4F9;--bar:#120F17;--bt:#BBAEBB;--vo:.5}}
+text{font-family:Georgia,'Times New Roman',serif}
+.bg{fill:var(--bg)}.veil{opacity:var(--vo)}.tt{fill:var(--tt)}.bar{fill:var(--bar)}.bt{fill:var(--bt)}
+</style>
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#DDAFC2"/><stop offset=".55" stop-color="#BDA9D8"/><stop offset="1" stop-color="#C5D6E8"/></linearGradient>
+<clipPath id="c"><rect width="1000" height="340" rx="18"/></clipPath>
+<path id="sp" d="M0,-12 L3,-3 L12,0 L3,3 L0,12 L-3,3 L-12,0 L-3,-3Z"/>
+</defs>
+<g clip-path="url(#c)">
+<rect class="bg" width="1000" height="340"/>
+<rect class="veil" width="1000" height="340" fill="url(#g)"/>
+<g opacity=".35">
+<circle cx="150" cy="215" r="70" fill="#E9D99F"><animateTransform attributeName="transform" type="translate" values="0 0;0 -14;0 0" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="860" cy="120" r="90" fill="#B9CDBB"><animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="690" cy="295" r="60" fill="#DDAFC2"><animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="8s" repeatCount="indefinite"/></circle>
+</g>
+<use href="#sp" x="210" y="105" fill="#FFF8FB"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></use>
+<use href="#sp" x="790" y="90" fill="#FFF8FB"><animate attributeName="opacity" values=".2;1;.2" dur="4s" begin="1s" repeatCount="indefinite"/></use>
+<use href="#sp" x="905" y="235" fill="#FFF8FB"><animate attributeName="opacity" values=".2;1;.2" dur="3.5s" begin="2s" repeatCount="indefinite"/></use>
+<use href="#sp" x="95" y="270" fill="#FFF8FB"><animate attributeName="opacity" values=".2;1;.2" dur="4.5s" begin=".5s" repeatCount="indefinite"/></use>
+<use href="#sp" x="620" y="62" fill="#FFF8FB"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" begin="1.5s" repeatCount="indefinite"/></use>
+<text x="500" y="116" text-anchor="middle" class="tt" opacity=".8" font-size="13" letter-spacing="8">NOW SHOWING</text>
+<text x="500" y="196" text-anchor="middle" class="tt" font-size="72" font-weight="700" letter-spacing="9">INA ADHIKARI</text>
+<rect x="420" y="222" width="160" height="2" rx="1" class="tt" opacity=".5"/>
+<text x="500" y="256" text-anchor="middle" class="tt" font-size="15" letter-spacing="4">UI/UX DESIGNER · FRONTEND DEVELOPER · HACKATHON WINNER</text>
+<rect class="bar" width="1000" height="34"/>
+<rect class="bar" y="306" width="1000" height="34"/>
+<text x="500" y="22" text-anchor="middle" class="bt" font-size="11" letter-spacing="6">AN INA ADHIKARI PRODUCTION</text>
+<text x="500" y="327" text-anchor="middle" class="bt" font-size="11" letter-spacing="6">BHAKTAPUR · NEPAL</text>
+</g>
+</svg>
